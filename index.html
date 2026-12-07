@@ -847,22 +847,22 @@ document.addEventListener('click',e=>{let b=e.target.closest('[data-action="p216
 if(navigator.standalone===true)document.documentElement.setAttribute("data-p221-standalone","");
 const P22css=document.createElement('style');P22css.textContent=`
 /* Single header row, same baseline on every page. Existing elements retained for compatibility. */
-html .shell,html.v15-planning .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:9px;row-gap:0;padding-top:calc(8px + env(safe-area-inset-top,0px))}
+html .shell,html.v15-planning .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:7px;row-gap:0;padding-top:calc(6px + env(safe-area-inset-top,0px))}
 html .shell>.top{display:contents}
 /* 22.1: keep iPadOS system chrome clear in home-screen mode, even when its inset reports zero. */
-@media (display-mode:standalone), (display-mode:fullscreen){html .shell,html.v15-planning .shell{padding-top:20px;padding-top:max(20px,calc(4px + env(safe-area-inset-top,0px)))}}
-html[data-p221-standalone] .shell,html[data-p221-standalone].v15-planning .shell{padding-top:20px;padding-top:max(20px,calc(4px + env(safe-area-inset-top,0px)))}
+@media (display-mode:standalone), (display-mode:fullscreen){html .shell,html.v15-planning .shell{padding-top:16px;padding-top:max(16px,calc(2px + env(safe-area-inset-top,0px)))}}
+html[data-p221-standalone] .shell,html[data-p221-standalone].v15-planning .shell{padding-top:16px;padding-top:max(16px,calc(2px + env(safe-area-inset-top,0px)))}
 html .shell>.top>.brand,html #quickAdd,html .u-top-undo{display:none!important}
-html .shell>.nav{grid-column:1;grid-row:1;align-self:start;min-width:0;margin:0 0 10px;display:flex;flex-wrap:nowrap;justify-content:space-between;overflow-x:auto;scrollbar-width:none;padding:4px;gap:3px;border-radius:17px}
+html .shell>.nav{grid-column:1;grid-row:1;align-self:start;min-width:0;margin:0 0 8px;display:flex;flex-wrap:nowrap;justify-content:space-between;overflow-x:auto;scrollbar-width:none;padding:3px;gap:3px;border-radius:17px}
 html .shell>.nav button{flex:1 0 auto;min-height:40px;padding:8px 10px;gap:6px;border-radius:12px;white-space:nowrap}
-html .shell>.top>.topright{grid-column:2;grid-row:1;align-self:start;display:flex;gap:6px;margin:0 0 10px;padding:4px 0;align-items:center}
+html .shell>.top>.topright{grid-column:2;grid-row:1;align-self:start;display:flex;gap:6px;margin:0 0 8px;padding:3px 0;align-items:center}
 html .shell>.top>.topright .iconbtn{display:inline-grid;width:42px;height:42px;border-radius:15px;box-shadow:0 2px 6px #00000006}
 html .topright .iconbtn .icon{width:19px;height:19px}
 html .shell>#view,html .shell>.footer{grid-column:1/-1}
 /* 22.3: compact page header; preserve all card and calendar dimensions. */
-html .shell>#view>.hero{margin-bottom:10px}html.v15-planning .shell>#view>.hero{margin-bottom:6px}
+html .shell>#view>.hero{margin-bottom:8px}html.v15-planning .shell>#view>.hero{margin-bottom:5px}
 @media(max-width:850px){html .shell>.nav{justify-content:flex-start}html .shell>.nav button{flex:0 0 auto;padding-inline:9px}}
-@media(max-width:480px){html .shell{column-gap:5px}html .shell>.nav{margin-bottom:10px;border-radius:14px;padding:3px}html .shell>.nav button{min-height:35px;padding:6px 9px}html .shell>.top>.topright{gap:4px;padding:2px 0;margin-bottom:10px}html .shell>.top>.topright .iconbtn{width:36px;height:36px;border-radius:12px}html .topright .iconbtn .icon{width:17px;height:17px}}
+@media(max-width:480px){html .shell{column-gap:5px}html .shell>.nav{margin-bottom:8px;border-radius:14px;padding:3px}html .shell>.nav button{min-height:35px;padding:6px 9px}html .shell>.top>.topright{gap:4px;padding:2px 0;margin-bottom:8px}html .shell>.top>.topright .iconbtn{width:36px;height:36px;border-radius:12px}html .topright .iconbtn .icon{width:17px;height:17px}}
 /* Retain the current palette and density. Only refine the edges and interaction states. */
 html:not([data-ustyle=midnight]) .card,html:not([data-ustyle=midnight]) .metric{box-shadow:0 2px 10px #27334c06;}
 html .btn,html .iconbtn,html .nav button,html .p22-setting-row{transition:background-color .15s ease,box-shadow .15s ease,color .15s ease,transform .12s ease}
@@ -877,6 +877,23 @@ html #agendaResults .taskactions{gap:1px}
 .p22-settings-group{margin:0 0 17px}.p22-settings-group>h3{font-size:12px;color:var(--muted);font-weight:600;margin:0 8px 6px}.p22-settings-list{border:1px solid var(--line);border-radius:15px;background:var(--paper);overflow:hidden}
 .p22-setting-row{width:100%;display:flex;gap:10px;align-items:center;text-align:left;padding:10px 12px;min-height:48px;color:var(--ink);border:0;background:transparent;font-size:14px}.p22-setting-row+.p22-setting-row{border-top:1px solid var(--line)}.p22-setting-row:hover{background:var(--accent-soft)}.p22-setting-row:active{transform:scale(.99)}.p22-setting-icon{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--accent)}.p22-setting-icon .icon{width:17px;height:17px}.p22-setting-text{flex:1;min-width:0;display:grid;gap:1px}.p22-setting-text strong{font-weight:600}.p22-setting-text small{font-size:11px;line-height:1.35;white-space:normal}.p22-setting-arrow{color:var(--muted);opacity:.7}.p22-setting-arrow .icon{width:15px;height:15px}.p22-back{margin:0 0 12px;color:var(--accent);padding:4px 0;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:4px}.p22-appearance label.p22-field{display:grid;gap:5px;margin:11px 0;font-size:13px;font-weight:600}.p22-appearance select{width:100%;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--paper)}
 @media(prefers-reduced-motion:reduce){html .btn,html .iconbtn,html .nav button,html .p22-setting-row{transition:none}}
+
+/* 22.5 — small density refinement; preserve all timeline dimensions and controls. */
+html .shell>#view>.hero{gap:6px}
+html .shell>#view .u-custom-dashboard{gap:12px}
+html .shell>#view .layout{gap:12px}
+.p22-settings-group{margin-bottom:13px}.p22-setting-row{padding-block:8px;min-height:44px}
+.p225-color-button{flex:none;width:35px;height:30px;padding:3px;border:1px solid var(--line);border-radius:8px;background:var(--paper);display:grid;place-items:center}
+.p225-color-button i{display:block;width:100%;height:100%;border:1px solid #0002;border-radius:5px;background:var(--p225-swatch)}
+.p225-color-button[aria-expanded=true]{outline:2px solid var(--accent);outline-offset:1px}
+.p225-color-editor{flex-basis:100%;min-width:0;display:grid;gap:9px;border:1px solid var(--line);border-radius:13px;padding:11px 12px;background:var(--paper);color:var(--ink)}
+.p225-color-preview{display:flex;align-items:center;gap:9px}.p225-color-chip{width:38px;height:31px;border:1px solid #8885;border-radius:8px;flex:none}.p225-color-preview strong{font-size:13px}.p225-color-preview small{display:block}
+.p225-color-editor label{display:grid;grid-template-columns:85px minmax(0,1fr) 42px;gap:8px;align-items:center;font-size:12px;color:var(--ink)}
+.p225-color-editor input[type=range]{width:100%;min-width:0;margin:0;height:28px;accent-color:var(--accent);touch-action:pan-y}
+.p225-color-editor output{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.p225-color-editor .p225-hex{grid-template-columns:85px minmax(0,1fr)}.p225-color-editor input[type=text]{min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:var(--paper);font-family:ui-monospace,monospace;text-transform:uppercase}
+.p225-color-editor input[aria-invalid=true]{border-color:#d85c71}.p225-color-actions{display:flex;justify-content:flex-end;gap:7px;flex-wrap:wrap}.p225-color-actions .btn{min-height:34px}.p225-color-actions button:disabled{opacity:.5;cursor:default}
+@media(max-width:480px){.p225-color-editor{padding:9px}.p225-color-editor label{grid-template-columns:68px minmax(0,1fr) 34px;gap:5px}.p225-color-editor .p225-hex{grid-template-columns:68px minmax(0,1fr)}}
 `;document.head.append(P22css);
 const P22oldSubjects=settingsModal;
 function P22back(){return '<button type="button" class="p22-back" data-action="p22-settings">'+ico('left')+' Ajustes</button>'}
@@ -896,6 +913,28 @@ document.addEventListener('click',e=>{let b=e.target.closest('[data-action]');if
 const P22oldModal=modal;modal=function(title,html){P22oldModal(title,html);if(['Personalizar Inicio','Plantillas y horario habitual','Cursos académicos','Historial y seguridad','Widget de agenda'].includes(title))$('modalBody').firstElementChild.insertAdjacentHTML('afterend',P22back())};
 // The header is visually reordered; keep selected tab in view on narrower screens.
 const P22oldNav=navRender;navRender=function(){P22oldNav();let nav=$('nav'),active=nav.querySelector('.active');if(active){let a=active.getBoundingClientRect(),n=nav.getBoundingClientRect();if(a.right>n.right)nav.scrollLeft+=a.right-n.right+5;else if(a.left<n.left)nav.scrollLeft-=n.left-a.left+5}};
+
+
+/* 22.5 — persistent in-app subject colour editor. Existing swatches and save pipeline preserved. */
+const P225subjectSettings=settingsModal;
+function P225hex(value){let x=String(value||'').trim();return /^#?[0-9a-f]{6}$/i.test(x)?('#'+x.replace(/^#/,'').toLowerCase()):null}
+function P225toHsl(hex){let [r,g,b]=hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255),max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min,l=(max+min)/2,h=0,s=0;if(d){s=d/(1-Math.abs(2*l-1));h=max===r?((g-b)/d)%6:max===g?(b-r)/d+2:(r-g)/d+4;h=(h*60+360)%360}return [Math.round(h)%360,Math.round(s*100),Math.round(l*100)]}
+function P225fromHsl(h,s,l){s/=100;l/=100;let c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs(h/60%2-1)),m=l-c/2,a=h<60?[c,x,0]:h<120?[x,c,0]:h<180?[0,c,x]:h<240?[0,x,c]:h<300?[x,0,c]:[c,0,x];return '#'+a.map(v=>Math.max(0,Math.min(255,Math.round((v+m)*255))).toString(16).padStart(2,'0')).join('')}
+function P225closeColor(){let editor=$('modalBody').querySelector('.p225-color-editor');if(editor){editor.closest('.subjectrow')?.querySelector('.p225-color-button')?.setAttribute('aria-expanded','false');editor.remove()}}
+function P225openColor(row,button,id){
+ let wasOpen=button.getAttribute('aria-expanded')==='true';P225closeColor();if(wasOpen)return;
+ let sub=state.subjects.find(x=>x.id===id);if(!sub)return;let original=P225hex(sub.color)||'#808080',draft=original;
+ let panel=document.createElement('div');panel.className='p225-color-editor';panel.innerHTML=`<div class="p225-color-preview"><div class="p225-color-chip" data-preview></div><div><strong>Color personalizado</strong><small>Prueba el tono antes de guardar</small></div></div><label>Tono<input type="range" min="0" max="359" step="1" data-channel="0" aria-label="Tono"><output></output></label><label>Saturación<input type="range" min="0" max="100" step="1" data-channel="1" aria-label="Saturación"><output></output></label><label>Luminosidad<input type="range" min="0" max="100" step="1" data-channel="2" aria-label="Luminosidad"><output></output></label><label class="p225-hex">Código HEX<input type="text" inputmode="text" autocapitalize="characters" spellcheck="false" maxlength="7" aria-label="Código hexadecimal"></label><div class="p225-color-actions"><button type="button" class="btn" data-cancel>Cancelar</button><button type="button" class="btn primary" data-save>Guardar color</button></div>`;
+ let ranges=[...panel.querySelectorAll('input[type=range]')],hex=panel.querySelector('input[type=text]'),apply=panel.querySelector('[data-save]'),preview=panel.querySelector('[data-preview]');
+ function refresh(syncRanges=true,syncHex=true){if(syncRanges)P225toHsl(draft).forEach((v,i)=>ranges[i].value=v);ranges.forEach((v,i)=>v.nextElementSibling.textContent=v.value+(i===0?'°':'%'));if(syncHex)hex.value=draft.toUpperCase();preview.style.background=draft;hex.setAttribute('aria-invalid','false');apply.disabled=false}
+ function slider(){draft=P225fromHsl(...ranges.map(v=>Number(v.value)));refresh(false,true)}
+ ranges.forEach(v=>{v.addEventListener('input',slider);v.addEventListener('change',slider)});
+ hex.addEventListener('input',()=>{let next=P225hex(hex.value);if(!next){hex.setAttribute('aria-invalid','true');apply.disabled=true;return}draft=next;refresh(true,false)});
+ panel.querySelector('[data-cancel]').addEventListener('click',()=>{P225closeColor();button.focus()});
+ apply.addEventListener('click',()=>{let next=P225hex(hex.value),current=state.subjects.find(x=>x.id===id);if(!next||!current)return;if(next!==P225hex(current.color)){current.color=next;save();render()}row.setAttribute('style',colorStyle(id));button.style.setProperty('--p225-swatch',next);row.querySelectorAll('.a17-swatch').forEach(b=>b.setAttribute('aria-pressed',String(P225hex(b.dataset.hex)===next)));P225closeColor();button.focus()});
+ row.append(panel);button.setAttribute('aria-expanded','true');refresh();
+}
+settingsModal=function(){P225subjectSettings();$('modalBody').querySelectorAll('input[type=color][data-color-id]').forEach(input=>{let id=input.dataset.colorId,row=input.closest('.subjectrow'),b=document.createElement('button');b.type='button';b.className='p225-color-button';b.dataset.p225Subject=id;b.setAttribute('aria-label',input.getAttribute('aria-label')||'Color personalizado');b.setAttribute('aria-expanded','false');b.title='Color personalizado';b.style.setProperty('--p225-swatch',input.value);b.innerHTML='<i aria-hidden="true"></i>';b.addEventListener('click',()=>P225openColor(row,b,id));input.replaceWith(b)})};
 
 recoveryInit();
 window.addEventListener('hashchange',recoveryInit);
