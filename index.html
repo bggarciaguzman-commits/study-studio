@@ -847,20 +847,22 @@ document.addEventListener('click',e=>{let b=e.target.closest('[data-action="p216
 if(navigator.standalone===true)document.documentElement.setAttribute("data-p221-standalone","");
 const P22css=document.createElement('style');P22css.textContent=`
 /* Single header row, same baseline on every page. Existing elements retained for compatibility. */
-html .shell,html.v15-planning .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:9px;row-gap:0;padding-top:calc(12px + env(safe-area-inset-top,0px))}
+html .shell,html.v15-planning .shell{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:9px;row-gap:0;padding-top:calc(8px + env(safe-area-inset-top,0px))}
 html .shell>.top{display:contents}
 /* 22.1: keep iPadOS system chrome clear in home-screen mode, even when its inset reports zero. */
-@media (display-mode:standalone), (display-mode:fullscreen){html .shell,html.v15-planning .shell{padding-top:44px;padding-top:max(44px,calc(12px + env(safe-area-inset-top,0px)))}}
-html[data-p221-standalone] .shell,html[data-p221-standalone].v15-planning .shell{padding-top:44px;padding-top:max(44px,calc(12px + env(safe-area-inset-top,0px)))}
+@media (display-mode:standalone), (display-mode:fullscreen){html .shell,html.v15-planning .shell{padding-top:26px;padding-top:max(26px,calc(6px + env(safe-area-inset-top,0px)))}}
+html[data-p221-standalone] .shell,html[data-p221-standalone].v15-planning .shell{padding-top:26px;padding-top:max(26px,calc(6px + env(safe-area-inset-top,0px)))}
 html .shell>.top>.brand,html #quickAdd,html .u-top-undo{display:none!important}
-html .shell>.nav{grid-column:1;grid-row:1;align-self:start;min-width:0;margin:0 0 18px;display:flex;flex-wrap:nowrap;justify-content:space-between;overflow-x:auto;scrollbar-width:none;padding:4px;gap:3px;border-radius:17px}
+html .shell>.nav{grid-column:1;grid-row:1;align-self:start;min-width:0;margin:0 0 12px;display:flex;flex-wrap:nowrap;justify-content:space-between;overflow-x:auto;scrollbar-width:none;padding:4px;gap:3px;border-radius:17px}
 html .shell>.nav button{flex:1 0 auto;min-height:40px;padding:8px 10px;gap:6px;border-radius:12px;white-space:nowrap}
-html .shell>.top>.topright{grid-column:2;grid-row:1;align-self:start;display:flex;gap:6px;margin:0 0 18px;padding:4px 0;align-items:center}
+html .shell>.top>.topright{grid-column:2;grid-row:1;align-self:start;display:flex;gap:6px;margin:0 0 12px;padding:4px 0;align-items:center}
 html .shell>.top>.topright .iconbtn{display:inline-grid;width:42px;height:42px;border-radius:15px;box-shadow:0 2px 6px #00000006}
 html .topright .iconbtn .icon{width:19px;height:19px}
 html .shell>#view,html .shell>.footer{grid-column:1/-1}
+/* 22.3: compact page header; preserve all card and calendar dimensions. */
+html .shell>#view>.hero{margin-bottom:10px}html.v15-planning .shell>#view>.hero{margin-bottom:6px}
 @media(max-width:850px){html .shell>.nav{justify-content:flex-start}html .shell>.nav button{flex:0 0 auto;padding-inline:9px}}
-@media(max-width:480px){html .shell{column-gap:5px}html .shell>.nav{margin-bottom:13px;border-radius:14px;padding:3px}html .shell>.nav button{min-height:35px;padding:6px 9px}html .shell>.top>.topright{gap:4px;padding:2px 0;margin-bottom:13px}html .shell>.top>.topright .iconbtn{width:36px;height:36px;border-radius:12px}html .topright .iconbtn .icon{width:17px;height:17px}}
+@media(max-width:480px){html .shell{column-gap:5px}html .shell>.nav{margin-bottom:10px;border-radius:14px;padding:3px}html .shell>.nav button{min-height:35px;padding:6px 9px}html .shell>.top>.topright{gap:4px;padding:2px 0;margin-bottom:10px}html .shell>.top>.topright .iconbtn{width:36px;height:36px;border-radius:12px}html .topright .iconbtn .icon{width:17px;height:17px}}
 /* Retain the current palette and density. Only refine the edges and interaction states. */
 html:not([data-ustyle=midnight]) .card,html:not([data-ustyle=midnight]) .metric{box-shadow:0 2px 10px #27334c06;}
 html .btn,html .iconbtn,html .nav button,html .p22-setting-row{transition:background-color .15s ease,box-shadow .15s ease,color .15s ease,transform .12s ease}
